@@ -1,11 +1,13 @@
 Summary
 
-# Creation
+## Creation
 
-# Modification
+### jen_grid_create(width, height, [cleared])
 
-# Instantiation
+## Modification
 
-# Transformation
+## Instantiation
 
-# Debugging
+## Transformation
+
+## Debugging
