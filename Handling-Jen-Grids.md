@@ -2,7 +2,7 @@ Summary
 
 ## Creation
 
-### jen_grid_create(width, height, [cleared])
+### jen_grid_create
 
 ## Modification
 
