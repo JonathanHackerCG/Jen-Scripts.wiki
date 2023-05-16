@@ -3,7 +3,7 @@
 ### Setup
 * jen_set_cellsize
 ### Initialization
-* jen_grid_create
+* [jen_grid_create](https://github.com/JonathanHackerCG/Jen-Scripts/wiki/JenGrids#jen_grid_create)
 * jen_grid_destroy
 * jen_grid_exists
 ### Properties
